@@ -26,16 +26,14 @@ const PROFILE = {
       "Experienced in architecting large-scale apps with Clean Architecture, modularization, monorepo (Melos) and multi-repo setups. " +
       "Most recently built FX and crypto trading apps for Japanese clients (SBI FX, OANDA, Coincheck), owning the order modules, " +
       "and an AI-powered test automation project (Python, Maestro). " +
-      "Author of MAAC, an open-source MVVM framework for Flutter published on pub.dev. " +
-      "Open to mobile engineering, technical lead and test automation roles.",
+      "Open to senior mobile engineering and mobile lead roles.",
     vi:
       "Senior Mobile Developer với hơn 10 năm kinh nghiệm (từ 2014) trên Flutter, Android native (Kotlin) và iOS. " +
       "Từng lead Mobile Platform Team tại OneMount Group (VinID) và team mobile tại Vietlink. " +
       "Có kinh nghiệm xây dựng kiến trúc ứng dụng quy mô lớn: Clean Architecture, module hóa, monorepo (Melos) và multi-repo. " +
       "Gần đây phát triển các ứng dụng giao dịch FX và tiền mã hóa cho khách hàng Nhật Bản (SBI FX, OANDA, Coincheck), phụ trách module đặt lệnh, " +
       "cùng dự án tự động hóa kiểm thử bằng AI (Python, Maestro). " +
-      "Tác giả MAAC — framework MVVM mã nguồn mở cho Flutter trên pub.dev. " +
-      "Sẵn sàng cho các vị trí phát triển mobile, technical lead và test automation.",
+      "Sẵn sàng cho các vị trí senior mobile và mobile lead.",
   },
 
   experience: [
@@ -126,14 +124,28 @@ const PROFILE = {
       location: "Ho Chi Minh City",
       projects: [
         {
-          name: { en: "Metaverse VR App", vi: "Ứng dụng Metaverse (VR)" },
+          name: { en: "Frame — Android App", vi: "Frame — Ứng dụng Android" },
           desc: {
-            en: "Metaverse application for Oculus (Meta) VR headsets built with Unity; multi-user networking with Photon; lip sync — avatar mouth animation driven by voice volume. Not released.",
-            vi: "Phát triển ứng dụng metaverse trên kính thực tế ảo Oculus (Meta) bằng Unity; kết nối nhiều người dùng với Photon; xây dựng lip sync — đồng bộ animation khẩu hình miệng của avatar theo âm lượng giọng nói. Dự án chưa phát hành.",
+            en: "Developed features for the Android app, working with a Chinese client. Also contributed to the company's Android and Flutter codebases and supported the Git flow, CI/CD and release flow.",
+            vi: "Phát triển tính năng cho ứng dụng Android, làm việc với khách hàng Trung Quốc. Đồng thời đóng góp vào codebase Android và Flutter của công ty, hỗ trợ xây dựng Git flow, CI/CD và quy trình release.",
+          },
+        },
+        {
+          name: { en: "Mosh — Desktop App", vi: "Mosh — Ứng dụng Desktop" },
+          desc: {
+            en: "Built the desktop version of the Mosh application with Flutter Desktop: real-time communication over Socket RTC, Agora voice calls and video screen sharing.",
+            vi: "Phát triển phiên bản desktop của ứng dụng Mosh bằng Flutter Desktop: giao tiếp thời gian thực qua Socket RTC, gọi thoại bằng Agora và chia sẻ màn hình dạng video.",
+          },
+        },
+        {
+          name: { en: "Rove.to — Metaverse VR App", vi: "Rove.to — Ứng dụng Metaverse (VR)" },
+          desc: {
+            en: "Metaverse application for Oculus (Meta) VR headsets built with Unity; multi-user networking with Photon; lip sync — avatar mouth animation driven by voice volume. Also built the Rove app with Unity and Flutter, setting up its structure and the Flutter ↔ Unity communication bridge. Released; the product has since been discontinued.",
+            vi: "Phát triển ứng dụng metaverse trên kính thực tế ảo Oculus (Meta) bằng Unity; kết nối nhiều người dùng với Photon; xây dựng lip sync — đồng bộ animation khẩu hình miệng của avatar theo âm lượng giọng nói. Đồng thời xây dựng app Rove bằng Unity và Flutter, tạo cấu trúc dự án và cầu nối (bridge) giao tiếp giữa Flutter và Unity. Đã phát hành, hiện sản phẩm đã ngừng hoạt động.",
           },
         },
       ],
-      tech: ["Unity", "C#", "Photon", "Oculus (Meta) VR"],
+      tech: ["Android", "Flutter", "Flutter Desktop", "Agora", "CI/CD", "Unity", "C#", "Photon", "Oculus (Meta) VR"],
     },
     {
       company: "OneMount Group (VinID)",
@@ -145,12 +157,12 @@ const PROFILE = {
         {
           name: "VinShop",
           desc: {
-            en: "B2B e-commerce platform connecting grocery stores with suppliers. Led the Mobile Platform Team (5 developers) for a modular Flutter app made of many small modules, each developed in its own repository (multi-repo).",
-            vi: "Nền tảng thương mại điện tử B2B kết nối cửa hàng tạp hóa với nhà cung cấp. Lead Mobile Platform Team (5 developer) của ứng dụng Flutter theo kiến trúc module hóa: app gồm nhiều module nhỏ, mỗi module phát triển trong repo riêng (multi-repo).",
+            en: "B2B e-commerce platform connecting grocery stores with suppliers. Led the 5-developer Mobile Platform Team on a modular, multi-repo Flutter app; managed App Store and Google Play releases with Bitrise CI/CD.",
+            vi: "Nền tảng TMĐT B2B kết nối cửa hàng tạp hóa với nhà cung cấp. Lead Mobile Platform Team (5 developer) phát triển app Flutter module hóa, multi-repo; quản lý release lên App Store và Google Play với Bitrise CI/CD.",
           },
         },
       ],
-      tech: ["Flutter", "Modular architecture", "Multi-repo"],
+      tech: ["Flutter", "Modular architecture", "Multi-repo", "Bitrise", "CI/CD"],
     },
     {
       company: "Vietlink",
@@ -226,15 +238,15 @@ const PROFILE = {
     },
   ],
 
-  // Open-source work (author & maintainer)
+  // Side projects (shown last, after Education)
   openSource: [
     {
       name: "MAAC — Flutter MVVM framework",
       link: "https://github.com/MinhMark123123/maac",
       pub: "https://pub.dev/packages/maac_mvvm",
       desc: {
-        en: "Author and maintainer of an open-source MVVM framework for Flutter, inspired by Android architecture: lifecycle-aware ViewModels (onResume / onPause / onDispose), reactive StreamData bindings with granular rebuilds, code generation to reduce boilerplate, and dependency-injection integrations. Published on pub.dev (MIT).",
-        vi: "Tác giả và người duy trì framework MVVM mã nguồn mở cho Flutter, lấy cảm hứng từ kiến trúc Android: ViewModel theo vòng đời (onResume / onPause / onDispose), binding dữ liệu reactive bằng StreamData với rebuild chi tiết, sinh code giảm boilerplate và tích hợp dependency injection. Phát hành trên pub.dev (MIT).",
+        en: "Open-source MVVM framework for Flutter, inspired by Android architecture, with lifecycle-aware ViewModels, reactive bindings and code generation. Organized as a Melos monorepo of 6 packages, covered by unit and widget tests (Mockito). Published on pub.dev (MIT).",
+        vi: "Framework MVVM mã nguồn mở cho Flutter, lấy cảm hứng từ kiến trúc Android, gồm ViewModel theo vòng đời, binding dữ liệu reactive và sinh code. Tổ chức monorepo bằng Melos với 6 package, có unit test và widget test (Mockito). Phát hành trên pub.dev (MIT).",
       },
       packages: [
         { name: "maac_mvvm", desc: { en: "Core MVVM & lifecycle", vi: "Lõi MVVM & vòng đời" } },
@@ -259,8 +271,8 @@ const PROFILE = {
   skills: [
     { group: "Mobile", items: ["Flutter", "Dart", "Android (Kotlin)", "iOS", "React Native bridge", "Flutter add-to-app"] },
     { group: { en: "Architecture", vi: "Kiến trúc" }, items: ["MVVM", "Clean Architecture", "Modular architecture", "Monorepo (Melos)", "Multi-repo", "Code generation", "GetIt", "Riverpod"] },
-    { group: { en: "Testing & Automation", vi: "Kiểm thử & Tự động hóa" }, items: ["Maestro", "Python", { en: "AI-powered test automation", vi: "Tự động hóa kiểm thử bằng AI" }] },
-    { group: "Game / VR", items: ["Unity", "C#", "Photon", "Oculus (Meta) VR"] },
+    { group: { en: "Testing & Automation", vi: "Kiểm thử & Tự động hóa" }, items: [{ en: "Unit & widget testing", vi: "Unit test & widget test" }, "Mockito", "Maestro", "Python", { en: "AI-powered test automation", vi: "Tự động hóa kiểm thử bằng AI" }, "CI/CD (Bitrise, GitHub Actions)"] },
+    { group: "Game / VR", items: ["Unity", "C#", "Flame", "Photon", "Oculus (Meta) VR"] },
     { group: { en: "Domains", vi: "Lĩnh vực" }, items: [{ en: "FX & crypto trading", vi: "Giao dịch FX & tiền mã hóa" }, { en: "B2B e-commerce", vi: "TMĐT B2B" }, "POS", "Loyalty", "Proptech"] },
     { group: { en: "Languages", vi: "Ngôn ngữ" }, items: [{ en: "Vietnamese (native)", vi: "Tiếng Việt (bản ngữ)" }, { en: "English (basic communication)", vi: "Tiếng Anh (giao tiếp cơ bản)" }] },
   ],

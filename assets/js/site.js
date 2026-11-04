@@ -27,7 +27,6 @@ function renderProfile() {
     return first ? monthsBetween(first, today()) : 0;
   })();
   const projectCount = P.experience.reduce((n, e) => n + (e.projects?.length || 0), 0);
-  const packageCount = (P.openSource || []).reduce((n, o) => n + (o.packages?.length || 0), 0);
 
   $("#heroName").textContent = P.name;
   $("#heroAvatarWrap").hidden = !P.avatar;
@@ -44,7 +43,6 @@ function renderProfile() {
     [Math.floor(totalMonths / 12) + "+", t("stat.years")],
     [P.experience.length, t("stat.companies")],
     [projectCount, t("stat.projects")],
-    [packageCount, t("stat.packages")],
   ].map(([n, l]) => `<div class="stat reveal"><div class="stat-num">${n}</div><div class="stat-lbl">${l}</div></div>`).join("");
 
   $("#about").textContent = L(P.summary);
@@ -125,9 +123,8 @@ function renderCV() {
 
   const os = (P.openSource || []).map((o) => `
     <div class="cv-job">
-      <div class="cv-job-head"><strong>${esc(L(o.name))}</strong><span><a href="${esc(o.link)}">${esc(short(o.link))}</a></span></div>
+      <div class="cv-job-head"><strong>${esc(L(o.name))}</strong>${o.link ? `<span><a href="${esc(o.link)}">${esc(short(o.link))}</a></span>` : ""}</div>
       <p>${esc(L(o.desc))}</p>
-      <div class="cv-tech">${(o.packages || []).map((p) => esc(p.name)).join(" · ")}</div>
     </div>`);
 
   const showPhoto = P.avatar && store.get("cvPhoto", P.avatarOnCv);
@@ -145,11 +142,11 @@ function renderCV() {
     </header>
     <h2>${t("cv.summary")}</h2><p>${esc(L(P.summary))}</p>
     ${section(t("cv.experience"), jobs)}
-    ${section(t("cv.openSource"), os)}
     <h2>${t("cv.skills")}</h2>
     <div class="cv-skills">${P.skills.map((g) => `<div class="cv-skill"><strong>${esc(L(g.group))}:</strong> ${g.items.map((x) => esc(L(x))).join(", ")}</div>`).join("")}</div>
     <h2>${t("cv.education")}</h2>
-    ${P.education.map((e) => `<div class="cv-job-head"><strong>${ph(e.degree)} · ${esc(L(e.school))}</strong><span>${esc(e.start)} – ${esc(e.end)}</span></div>`).join("")}`;
+    ${P.education.map((e) => `<div class="cv-job-head"><strong>${ph(e.degree)} · ${esc(L(e.school))}</strong><span>${esc(e.start)} – ${esc(e.end)}</span></div>`).join("")}
+    ${section(t("cv.openSource"), os)}`;
 }
 
 // ---------- Motion: parallax, marquee, reveal ----------
