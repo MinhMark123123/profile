@@ -61,8 +61,8 @@ const PROFILE = {
         {
           name: "Coincheck — Mobile Trading",
           desc: {
-            en: "Crypto trading app for Japanese clients (native Android & iOS). Owned the CFD order module.",
-            vi: "Ứng dụng giao dịch tiền mã hóa cho khách hàng Nhật Bản (Android & iOS native). Phụ trách module đặt lệnh CFD.",
+            en: "Crypto trading app for Japanese clients (native Android & iOS — Jetpack Compose, SwiftUI). Owned the CFD order module.",
+            vi: "Ứng dụng giao dịch tiền mã hóa cho khách hàng Nhật Bản (Android & iOS native — Jetpack Compose, SwiftUI). Phụ trách module đặt lệnh CFD.",
           },
         },
         {
@@ -85,8 +85,8 @@ const PROFILE = {
         {
           name: "Coincheck — Mobile Trading",
           desc: {
-            en: "Crypto trading app for Japanese clients (native Android & iOS). Owned the CFD order module.",
-            vi: "Ứng dụng giao dịch tiền mã hóa cho khách hàng Nhật Bản (Android & iOS native). Phụ trách module đặt lệnh CFD.",
+            en: "Crypto trading app for Japanese clients (native Android & iOS — Jetpack Compose, SwiftUI). Owned the CFD order module.",
+            vi: "Ứng dụng giao dịch tiền mã hóa cho khách hàng Nhật Bản (Android & iOS native — Jetpack Compose, SwiftUI). Phụ trách module đặt lệnh CFD.",
           },
         },
         {
@@ -97,7 +97,7 @@ const PROFILE = {
           },
         },
       ],
-      tech: ["Flutter", "Clean Architecture", "Melos", "Android", "iOS", "Python", "Maestro"],
+      tech: ["Flutter", "Clean Architecture", "Melos", "Android", "Jetpack Compose", "iOS", "SwiftUI", "Python", "Maestro"],
     },
     {
       company: "Nova ID (NovaLand Group)",
@@ -269,7 +269,7 @@ const PROFILE = {
   ],
 
   skills: [
-    { group: "Mobile", items: ["Flutter", "Dart", "Android (Kotlin)", "iOS", "React Native bridge", "Flutter add-to-app"] },
+    { group: "Mobile", items: ["Flutter", "Dart", "Android (Kotlin, Jetpack Compose)", "iOS (Swift, SwiftUI)", "React Native bridge", "Flutter add-to-app"] },
     { group: { en: "Architecture", vi: "Kiến trúc" }, items: ["MVVM", "Clean Architecture", "Modular architecture", "Monorepo (Melos)", "Multi-repo", "Code generation", "GetIt", "Riverpod"] },
     { group: { en: "Testing & Automation", vi: "Kiểm thử & Tự động hóa" }, items: [{ en: "Unit & widget testing", vi: "Unit test & widget test" }, "Mockito", "Maestro", "Python", { en: "AI-powered test automation", vi: "Tự động hóa kiểm thử bằng AI" }, "CI/CD (Bitrise, GitHub Actions)"] },
     { group: "Game / VR", items: ["Unity", "C#", "Flame", "Photon", "Oculus (Meta) VR"] },
