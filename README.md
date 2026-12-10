@@ -39,3 +39,12 @@ python3 -m http.server 8000   # then open http://localhost:8000
 ## Deploy on GitHub Pages
 
 Settings → Pages → Source: *Deploy from a branch* → `main` / root.
+
+GitHub Pages caches files for about 10 minutes, so each CSS/JS link in
+`index.html` carries a `?v=YYYYMMDD` version.
+Bump it whenever a CSS or JS file changes, or visitors may get
+the new `data.js` with an old `site.js`:
+
+```sh
+sed -i '' -E 's/\?v=[0-9]+/?v='"$(date +%Y%m%d)"'/g' index.html
+```

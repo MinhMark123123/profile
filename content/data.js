@@ -238,8 +238,25 @@ const PROFILE = {
     },
   ],
 
-  // Side projects (shown last, after Education)
+  // Side projects (shown right after Experience)
   openSource: [
+    {
+      name: "Last Hero — isometric action-RPG for mobile",
+      status: { en: "Coming soon", vi: "Sắp ra mắt" },
+      desc: {
+        en: "Landscape isometric action-RPG for phones, built with Flutter and Flame: 3 classes (Hunter, Warrior, Mage) with skill trees, 4 overworld regions with boss dungeons, enemy AI, equipment and economy systems and 76 quests, running at 60 fps on real devices. CI on GitHub Actions, CD on GitHub Actions with a self-hosted runner.",
+        vi: "Game action-RPG góc nhìn isometric (màn hình ngang) cho điện thoại, xây dựng bằng Flutter và Flame: 3 lớp nhân vật (Hunter, Warrior, Mage) với cây kỹ năng, 4 vùng bản đồ kèm dungeon boss, AI quái, hệ thống trang bị và kinh tế cùng 76 nhiệm vụ, chạy 60 fps trên máy thật. CI bằng GitHub Actions, CD bằng GitHub Actions với self-hosted runner.",
+      },
+      tech: ["Flutter", "Flame", "Dart", "Melos monorepo", "MAAC MVVM", "Code generation", "Firebase", "Crashlytics", "GitHub Actions", "Self-hosted runner", { en: "Localization", vi: "Đa ngôn ngữ" }],
+    },
+    {
+      name: "DocuFill — document auto-fill desktop app",
+      desc: {
+        en: "Flutter desktop app (Windows) that turns any Word/Excel file into a reusable template: users configure their own fields, then the app fills them in, by hand or extracted automatically from source files (scanned PDFs, Word, Excel), and exports the finished document. Extraction runs online with Gemini or fully offline with a Python engine (OCR, rules learned from the user's past exports, optional local LLM Qwen3-4B via llama.cpp; runs on low-spec office PCs with under 8 GB RAM), with batch drafts processed in the background and low-confidence fields flagged for review.",
+        vi: "Ứng dụng desktop Flutter (Windows) biến bất kỳ file Word/Excel nào thành template dùng lại được: người dùng tự cấu hình các trường, ứng dụng điền giá trị (nhập tay hoặc trích xuất tự động từ file nguồn như PDF scan, Word, Excel) và xuất ra tài liệu hoàn chỉnh. Trích xuất online bằng Gemini hoặc hoàn toàn offline bằng engine Python (OCR, học luật từ lịch sử xuất của người dùng, tùy chọn LLM local Qwen3-4B qua llama.cpp; dùng được trên máy văn phòng cấu hình thấp, RAM dưới 8 GB), hỗ trợ bản nháp hàng loạt xử lý ở nền và đánh dấu trường có độ tin cậy thấp để người dùng duyệt.",
+      },
+      tech: ["Flutter", "Windows desktop", "Melos monorepo", "MVVM", "GetIt", "GoRouter", "Isar", "Gemini", "Python", "PP-OCR", "VietOCR", "ONNX", "llama.cpp (Qwen3-4B)", "PyInstaller", "Inno Setup"],
+    },
     {
       name: "MAAC — Flutter MVVM framework",
       link: "https://github.com/MinhMark123123/maac",
