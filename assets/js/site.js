@@ -68,13 +68,14 @@ function renderProfile() {
   $("#openSource").innerHTML = (P.openSource || []).map((o) => `
     <article class="os-card reveal">
       <div class="os-head">
-        <h3>${esc(L(o.name))}</h3>
+        <h3>${esc(L(o.name))}${o.status ? ` <span class="badge">${esc(L(o.status))}</span>` : ""}</h3>
         <div class="os-links">
           ${o.link ? `<a class="btn btn-ghost btn-sm" href="${esc(o.link)}" target="_blank" rel="noopener">GitHub ↗</a>` : ""}
           ${o.pub ? `<a class="btn btn-ghost btn-sm" href="${esc(o.pub)}" target="_blank" rel="noopener">pub.dev ↗</a>` : ""}
         </div>
       </div>
       <p>${esc(L(o.desc))}</p>
+      ${o.tech?.length ? `<div class="chips">${chips(o.tech)}</div>` : ""}
       <div class="pkg-grid">
         ${(o.packages || []).map((p) => `
           <a class="pkg" href="https://pub.dev/packages/${esc(p.name)}" target="_blank" rel="noopener">
@@ -123,8 +124,9 @@ function renderCV() {
 
   const os = (P.openSource || []).map((o) => `
     <div class="cv-job">
-      <div class="cv-job-head"><strong>${esc(L(o.name))}</strong>${o.link ? `<span><a href="${esc(o.link)}">${esc(short(o.link))}</a></span>` : ""}</div>
+      <div class="cv-job-head"><strong>${esc(L(o.name))}${o.status ? ` (${esc(L(o.status))})` : ""}</strong>${o.link ? `<span><a href="${esc(o.link)}">${esc(short(o.link))}</a></span>` : ""}</div>
       <p>${esc(L(o.desc))}</p>
+      ${o.tech?.length ? `<div class="cv-tech">${o.tech.map((x) => esc(L(x))).join(" · ")}</div>` : ""}
     </div>`);
 
   const showPhoto = P.avatar && store.get("cvPhoto", P.avatarOnCv);
@@ -142,11 +144,11 @@ function renderCV() {
     </header>
     <h2>${t("cv.summary")}</h2><p>${esc(L(P.summary))}</p>
     ${section(t("cv.experience"), jobs)}
+    ${section(t("cv.openSource"), os)}
     <h2>${t("cv.skills")}</h2>
     <div class="cv-skills">${P.skills.map((g) => `<div class="cv-skill"><strong>${esc(L(g.group))}:</strong> ${g.items.map((x) => esc(L(x))).join(", ")}</div>`).join("")}</div>
     <h2>${t("cv.education")}</h2>
-    ${P.education.map((e) => `<div class="cv-job-head"><strong>${ph(e.degree)} · ${esc(L(e.school))}</strong><span>${esc(e.start)} – ${esc(e.end)}</span></div>`).join("")}
-    ${section(t("cv.openSource"), os)}`;
+    ${P.education.map((e) => `<div class="cv-job-head"><strong>${ph(e.degree)} · ${esc(L(e.school))}</strong><span>${esc(e.start)} – ${esc(e.end)}</span></div>`).join("")}`;
 }
 
 // ---------- Motion: parallax, marquee, reveal ----------
